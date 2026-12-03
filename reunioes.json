@@ -1399,7 +1399,7 @@
  "20261203-0900-realinhamento-fluxogramas-engenharia-de": {
   "assunto": "Realinhamento Fluxogramas - Engenharia de Obras",
   "atualizadoEm": "",
-  "data": "2026-12-03",
+  "data": "2027-01-07",
   "fim": "12:00",
   "inicio": "09:00",
   "local": "9º andar, sala 1",
@@ -1427,17 +1427,6 @@
   "local": "Teams",
   "motivo": "",
   "organizador": true,
-  "status": "prevista"
- },
- "20261204-1500-tabela-de-preco-reuniao-3": {
-  "assunto": "Tabela de Preço - Reunião 3",
-  "atualizadoEm": "",
-  "data": "2026-12-04",
-  "fim": "16:30",
-  "inicio": "15:00",
-  "local": "6º andar, sala 1",
-  "motivo": "",
-  "organizador": false,
   "status": "prevista"
  },
  "20261207-1000-projeto-next-governanca-projetos-e-siste": {
@@ -1589,7 +1578,7 @@
   "data": "2026-12-09",
   "fim": "12:00",
   "inicio": "11:30",
-  "local": "6º andar, sala 5",
+  "local": "Teams",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -1974,7 +1963,7 @@
   "data": "2026-12-23",
   "fim": "12:00",
   "inicio": "11:30",
-  "local": "6º andar, sala 5",
+  "local": "Teams",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -2150,7 +2139,7 @@
   "data": "2026-12-30",
   "fim": "12:00",
   "inicio": "11:30",
-  "local": "6º andar, sala 5",
+  "local": "Teams",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -2326,7 +2315,7 @@
   "data": "2027-01-06",
   "fim": "12:00",
   "inicio": "11:30",
-  "local": "6º andar, sala 5",
+  "local": "Teams",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -2513,7 +2502,7 @@
   "data": "2027-01-13",
   "fim": "12:00",
   "inicio": "11:30",
-  "local": "6º andar, sala 5",
+  "local": "Teams",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -2689,7 +2678,7 @@
   "data": "2027-01-20",
   "fim": "12:00",
   "inicio": "11:30",
-  "local": "6º andar, sala 5",
+  "local": "Teams",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -2822,6 +2811,94 @@
   "fim": "17:30",
   "inicio": "17:00",
   "local": "7º andar, sala 1",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270126-1000-projeto-next-fup-governanca-marketing": {
+  "assunto": "Projeto Next - FUP - Governança - Marketing",
+  "atualizadoEm": "",
+  "data": "2027-01-26",
+  "fim": "10:30",
+  "inicio": "10:00",
+  "local": "7º andar, sala 1",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270126-1500-projeto-next-governanca-inc-make-it": {
+  "assunto": "Projeto Next - Governança - Inc. Make It",
+  "atualizadoEm": "",
+  "data": "2027-01-26",
+  "fim": "15:30",
+  "inicio": "15:00",
+  "local": "6º andar, sala 5",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270126-1700-projeto-next-governanca-inc-gadens": {
+  "assunto": "Projeto Next - Governança - Inc. Gadens",
+  "atualizadoEm": "",
+  "data": "2027-01-26",
+  "fim": "17:30",
+  "inicio": "17:00",
+  "local": "6º andar, sala 3",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270127-1130-projeto-next-fup-gmo": {
+  "assunto": "Projeto Next - FUP - GMO",
+  "atualizadoEm": "",
+  "data": "2027-01-27",
+  "fim": "12:00",
+  "inicio": "11:30",
+  "local": "Teams",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270127-1430-projeto-next-governanca-engenharia-de-ob": {
+  "assunto": "Projeto Next - Governança - Engenharia de Obras",
+  "atualizadoEm": "",
+  "data": "2027-01-27",
+  "fim": "15:00",
+  "inicio": "14:30",
+  "local": "6º andar, sala 5",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270127-1500-projeto-next-governanca": {
+  "assunto": "Projeto Next - Governança -",
+  "atualizadoEm": "",
+  "data": "2027-01-27",
+  "fim": "15:30",
+  "inicio": "15:00",
+  "local": "7º andar, sala 2",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270127-1600-projeto-next-governanca-secretaria-de-ve": {
+  "assunto": "Projeto Next - Governança - Secretaria de Vendas",
+  "atualizadoEm": "",
+  "data": "2027-01-27",
+  "fim": "16:30",
+  "inicio": "16:00",
+  "local": "7º andar, sala 1",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270128-1330-projeto-next-revisao-de-fluxos-incorpora": {
+  "assunto": "Projeto Next - Revisão de Fluxos - Incorporação Gadens",
+  "atualizadoEm": "",
+  "data": "2027-01-28",
+  "fim": "18:00",
+  "inicio": "13:30",
+  "local": "Teams",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
