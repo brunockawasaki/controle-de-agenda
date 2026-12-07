@@ -3133,5 +3133,17 @@
   "motivo": "Folga",
   "organizador": false,
   "status": "ausente"
+ },
+ "aus-20261201": {
+  "data": "2026-12-01",
+  "inicio": "00:00",
+  "fim": "23:59",
+  "assunto": "Ausência",
+  "local": "",
+  "organizador": false,
+  "status": "ausente",
+  "motivo": "Atestado médico",
+  "atualizadoEm": "2026-12-07T17:22:09.206Z",
+  "id": "aus-20261201"
  }
 }
