@@ -3145,5 +3145,17 @@
   "motivo": "Atestado médico",
   "atualizadoEm": "2026-12-07T17:22:09.206Z",
   "id": "aus-20261201"
+ },
+ "aus-20261202": {
+  "data": "2026-12-02",
+  "inicio": "00:00",
+  "fim": "23:59",
+  "assunto": "Ausência",
+  "local": "",
+  "organizador": false,
+  "status": "ausente",
+  "motivo": "Atestado médico",
+  "atualizadoEm": "2026-12-07T17:22:12.629Z",
+  "id": "aus-20261202"
  }
 }
