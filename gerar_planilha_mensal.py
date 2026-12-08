@@ -88,6 +88,15 @@ def larguras(ws, valores):
         ws.column_dimensions[get_column_letter(i)].width = w
 
 
+def fmt_rem(v):
+    # 'AAAA-MM-DD HH:MM' -> 'dd/mm/aaaa HH:MM'
+    try:
+        d, hh = (v + ' ').split(' ')[:2]
+        return '%s/%s/%s %s' % (d[8:10], d[5:7], d[0:4], hh)
+    except Exception:
+        return v or ''
+
+
 def conta(itens):
     c = {s: 0 for s in STATUS}
     for m in itens:
@@ -150,24 +159,25 @@ def montar(ano, mes, todos, agora, ausencias):
 
     # --- Reunioes
     wr = wb.create_sheet('Reuniões')
-    cabecalho(wr, 1, ['Data', 'Dia da semana', 'Início', 'Fim', 'Assunto', 'Local', 'Você organiza', 'Status', 'Motivo do cancelamento'])
+    cabecalho(wr, 1, ['Data', 'Dia da semana', 'Início', 'Fim', 'Assunto', 'Local', 'Você organiza', 'Status', 'Motivo do cancelamento', 'Remarcada para'])
     for i, m in enumerate(todos, 2):
         d = datetime.strptime(m['data'], '%Y-%m-%d').date()
         em_aus = m['data'] in ausencias
         vals = [d, DIAS[d.weekday()], m['inicio'], m.get('fim', ''), m.get('assunto', ''), m.get('local', ''),
-                'Sim' if m.get('organizador') else 'Não', 'Dia de ausência' if em_aus else ROTULO[m['status']], '' if em_aus else m.get('motivo', '')]
+                'Sim' if m.get('organizador') else 'Não', 'Dia de ausência' if em_aus else ROTULO[m['status']], '' if em_aus else m.get('motivo', ''),
+                fmt_rem(m.get('remarcadaPara')) if m['status'] == 'remarcada' and not em_aus else '']
         for col, v in enumerate(vals, 1):
             cel = wr.cell(row=i, column=col, value=v)
             cel.font, cel.border = F, BORDA
-            cel.alignment = Alignment(vertical='top', wrap_text=col in (5, 6, 9), horizontal='center' if col in (1, 3, 4, 7, 8) else 'left')
+            cel.alignment = Alignment(vertical='top', wrap_text=col in (5, 6, 9), horizontal='center' if col in (1, 3, 4, 7, 8, 10) else 'left')
         wr.cell(row=i, column=1).number_format = 'dd/mm/yyyy'
         fundo = AUSENCIA if em_aus else FUNDO[m['status']]
         if fundo:
             wr.cell(row=i, column=8).fill = fundo
-    larguras(wr, [12, 14, 8, 8, 58, 24, 14, 24, 40])
+    larguras(wr, [12, 14, 8, 8, 58, 24, 14, 24, 40, 20])
     wr.freeze_panes = 'A2'
     if todos:
-        wr.auto_filter.ref = 'A1:I%d' % (len(todos) + 1)
+        wr.auto_filter.ref = 'A1:J%d' % (len(todos) + 1)
 
     # --- Cancelamentos
     wc = wb.create_sheet('Cancelamentos')
@@ -186,6 +196,24 @@ def montar(ano, mes, todos, agora, ausencias):
     larguras(wc, [12, 8, 58, 24, 50])
     wc.freeze_panes = 'A2'
 
+    # --- Remarcadas (ficam no dia original, com o marcador Remarcada)
+    wm = wb.create_sheet('Remarcadas')
+    cabecalho(wm, 1, ['Data original', 'Início', 'Assunto', 'Remarcada para'])
+    rem = [m for m in itens if m['status'] == 'remarcada']
+    for i, m in enumerate(rem, 2):
+        d = datetime.strptime(m['data'], '%Y-%m-%d').date()
+        vals = [d, m['inicio'], m.get('assunto', ''), fmt_rem(m.get('remarcadaPara')) or 'não informado']
+        for col, v in enumerate(vals, 1):
+            cel = wm.cell(row=i, column=col, value=v)
+            cel.font, cel.border = F, BORDA
+            cel.alignment = Alignment(vertical='top', wrap_text=col == 3, horizontal='center' if col != 3 else 'left')
+            cel.fill = FUNDO['remarcada']
+        wm.cell(row=i, column=1).number_format = 'dd/mm/yyyy'
+    if not rem:
+        wm.cell(row=2, column=1, value='Nenhuma reunião remarcada neste mês.').font = F
+    larguras(wm, [14, 8, 58, 22])
+    wm.freeze_panes = 'A2'
+
     # --- Leia-me
     wl = wb.create_sheet('Leia-me')
     linhas = [
@@ -196,7 +224,8 @@ def montar(ano, mes, todos, agora, ausencias):
         ('Existe uma planilha por mês. A de cada mês é atualizada no mesmo arquivo, sem criar cópias.', F),
         ('Esta planilha é gerada automaticamente. Não edite à mão: a próxima atualização sobrescreve o que for alterado aqui.', F),
         ('Os status e os motivos são registrados na página Controle de Agenda, não nesta planilha.', F),
-        ('Abas: Resumo por dia, Reuniões (todas as reuniões do mês) e Cancelamentos (com o motivo).', F),
+        ('Abas: Resumo por dia, Reuniões (todas as reuniões do mês) Cancelamentos (com o motivo) e Remarcadas.', F),
+        ('Reunião remarcada continua no dia original, com o status Remarcada, e entra na contagem de Remarcadas; a coluna Remarcada para mostra o novo dia e horário (quando a rotina o encontrou no Outlook).', F),
         ('Dias de ausência (coluna Ausência do Resumo por dia): as reuniões desses dias ficam fora da contagem e aparecem na aba Reuniões como Dia de ausência.', F),
     ]
     for i, (t, fnt) in enumerate(linhas, 1):

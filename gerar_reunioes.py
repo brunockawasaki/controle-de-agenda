@@ -20,7 +20,11 @@ DESTINO = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'reunioes.jso
 
 
 def limpa(d):
-    return {k: d.get(k, '') for k in CAMPOS}
+    saida = {k: d.get(k, '') for k in CAMPOS}
+    # so em reuniao remarcada: novo dia e horario (AAAA-MM-DD HH:MM); nas demais o campo nem aparece
+    if d.get('remarcadaPara'):
+        saida['remarcadaPara'] = d['remarcadaPara']
+    return saida
 
 
 def le_artifact(pasta):
@@ -83,6 +87,8 @@ def main():
                 final[i] = a
             # Nome, dia, horario e local da reuniao vem sempre do Artifact, que os atualiza a partir do Outlook.
             final[i] = dict(final[i], **{k: a[k] for k in ('data', 'inicio', 'fim', 'local', 'assunto')})
+            if a.get('remarcadaPara'):
+                final[i]['remarcadaPara'] = a['remarcadaPara']
 
     with io.open(DESTINO, 'w', encoding='utf-8', newline='') as fh:
         fh.write(json.dumps(final, ensure_ascii=False, indent=1, sort_keys=True) + '\n')

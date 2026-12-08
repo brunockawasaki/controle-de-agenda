@@ -402,6 +402,7 @@
     if (conflict) h += '<span class="chip">Conflito de horário</span>';
     if (isPastUnregistered(m)) h += '<span class="chip">Falta registrar</span>';
     if (ausenciaDe(m.data)) h += '<span class="chip aus-chip">Dia de aus\u00eancia</span>';
+    if (m.status === 'remarcada' && m.remarcadaPara) { var rp = String(m.remarcadaPara).split(' '); h += '<span class="chip">Remarcada para ' + esc(rp[0].slice(8) + '/' + rp[0].slice(5, 7) + (rp[1] ? ' ' + rp[1] : '')) + '</span>'; }
     h += '</div></div>';
     if (ausenciaDe(m.data)) return h + '</article>';
     h += '<div class="status" role="group" aria-label="Status da reunião">';
