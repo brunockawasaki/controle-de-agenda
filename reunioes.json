@@ -1687,14 +1687,14 @@
  },
  "20261209-1430-reserva-para-lizandra": {
   "assunto": "reserva para Lizandra",
-  "atualizadoEm": "",
+  "atualizadoEm": "2026-12-09T22:11:52.648Z",
   "data": "2026-12-09",
   "fim": "15:00",
   "inicio": "14:30",
   "local": "6º andar, sala 5",
-  "motivo": "",
+  "motivo": "Cancelada sem pendências de prazo",
   "organizador": true,
-  "status": "prevista"
+  "status": "cancelada_sem_pendencia"
  },
  "20261209-1630-sem-assunto": {
   "assunto": "",
