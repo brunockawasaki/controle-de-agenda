@@ -1502,7 +1502,7 @@
   "data": "2026-12-09",
   "fim": "11:30",
   "inicio": "11:00",
-  "local": "6º andar, sala 3",
+  "local": "6º andar, sala 5",
   "motivo": "",
   "organizador": true,
   "status": "realizada"
@@ -1685,13 +1685,13 @@
   "organizador": true,
   "status": "cancelada_sem_pendencia"
  },
- "20261209-1500-projeto-next-governanca": {
-  "assunto": "Projeto Next - Governança -",
+ "20261209-1430-reserva-para-lizandra": {
+  "assunto": "reserva para Lizandra",
   "atualizadoEm": "",
   "data": "2026-12-09",
-  "fim": "15:30",
-  "inicio": "15:00",
-  "local": "7º andar, sala 2",
+  "fim": "15:00",
+  "inicio": "14:30",
+  "local": "6º andar, sala 5",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -1928,7 +1928,7 @@
   "status": "prevista"
  },
  "20261216-1500-projeto-next-governanca": {
-  "assunto": "Projeto Next - Governança -",
+  "assunto": "Projeto Next - Governança - Novos Negócios",
   "atualizadoEm": "",
   "data": "2026-12-16",
   "fim": "15:30",
@@ -2148,7 +2148,7 @@
   "status": "prevista"
  },
  "20261223-1500-projeto-next-governanca": {
-  "assunto": "Projeto Next - Governança -",
+  "assunto": "Projeto Next - Governança - Novos Negócios",
   "atualizadoEm": "",
   "data": "2026-12-23",
   "fim": "15:30",
@@ -2346,7 +2346,7 @@
   "status": "prevista"
  },
  "20261230-1500-projeto-next-governanca": {
-  "assunto": "Projeto Next - Governança -",
+  "assunto": "Projeto Next - Governança - Novos Negócios",
   "atualizadoEm": "",
   "data": "2026-12-30",
   "fim": "15:30",
@@ -2544,7 +2544,7 @@
   "status": "prevista"
  },
  "20270106-1500-projeto-next-governanca": {
-  "assunto": "Projeto Next - Governança -",
+  "assunto": "Projeto Next - Governança - Novos Negócios",
   "atualizadoEm": "",
   "data": "2027-01-06",
   "fim": "15:30",
@@ -2764,7 +2764,7 @@
   "status": "prevista"
  },
  "20270113-1500-projeto-next-governanca": {
-  "assunto": "Projeto Next - Governança -",
+  "assunto": "Projeto Next - Governança - Novos Negócios",
   "atualizadoEm": "",
   "data": "2027-01-13",
   "fim": "15:30",
@@ -2962,7 +2962,7 @@
   "status": "prevista"
  },
  "20270120-1500-projeto-next-governanca": {
-  "assunto": "Projeto Next - Governança -",
+  "assunto": "Projeto Next - Governança - Novos Negócios",
   "atualizadoEm": "",
   "data": "2027-01-20",
   "fim": "15:30",
@@ -3160,7 +3160,7 @@
   "status": "prevista"
  },
  "20270127-1500-projeto-next-governanca": {
-  "assunto": "Projeto Next - Governança -",
+  "assunto": "Projeto Next - Governança - Novos Negócios",
   "atualizadoEm": "",
   "data": "2027-01-27",
   "fim": "15:30",
@@ -3358,7 +3358,7 @@
   "status": "prevista"
  },
  "20270203-1500-projeto-next-governanca": {
-  "assunto": "Projeto Next - Governança -",
+  "assunto": "Projeto Next - Governança - Novos Negócios",
   "atualizadoEm": "",
   "data": "2027-02-03",
   "fim": "15:30",
