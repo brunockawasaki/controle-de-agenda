@@ -1568,8 +1568,8 @@
   "assunto": "Projeto Next - FUP - Governança - Marketing",
   "atualizadoEm": "",
   "data": "2026-12-09",
-  "fim": "13:30",
-  "inicio": "13:00",
+  "fim": "14:00",
+  "inicio": "13:30",
   "local": "7º andar, sala 1",
   "motivo": "",
   "organizador": true,
@@ -1696,12 +1696,12 @@
   "organizador": true,
   "status": "prevista"
  },
- "20261209-1600-projeto-next-governanca-secretaria-de-ve": {
-  "assunto": "Projeto Next - Governança - Secretaria de Vendas",
+ "20261209-1630-sem-assunto": {
+  "assunto": "",
   "atualizadoEm": "",
   "data": "2026-12-09",
-  "fim": "16:30",
-  "inicio": "16:00",
+  "fim": "17:00",
+  "inicio": "16:30",
   "local": "7º andar, sala 1",
   "motivo": "",
   "organizador": true,
@@ -1716,6 +1716,17 @@
   "local": "7º andar, sala 1",
   "motivo": "",
   "organizador": true,
+  "status": "prevista"
+ },
+ "20261210-0930-projeto-next-alinhamento-com-a-diretoria": {
+  "assunto": "Projeto Next - Alinhamento com a Diretoria - Desvios e Pontos de Atenção",
+  "atualizadoEm": "",
+  "data": "2026-12-10",
+  "fim": "10:30",
+  "inicio": "09:30",
+  "local": "8º andar, sala 1",
+  "motivo": "",
+  "organizador": false,
   "status": "prevista"
  },
  "20261210-1330-projeto-next-revisao-de-fluxos-incorpora": {
