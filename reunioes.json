@@ -1468,7 +1468,7 @@
   "data": "2026-12-07",
   "fim": "15:30",
   "inicio": "15:00",
-  "local": "Teams",
+  "local": "Teams e 6º andar, sala 4",
   "motivo": "",
   "organizador": true,
   "status": "realizada"
@@ -1479,7 +1479,7 @@
   "data": "2026-12-07",
   "fim": "16:00",
   "inicio": "15:30",
-  "local": "7º andar, sala 1",
+  "local": "6º andar, sala 4",
   "motivo": "",
   "organizador": true,
   "status": "realizada"
@@ -1493,7 +1493,19 @@
   "local": "6º andar, sala 3",
   "motivo": "",
   "organizador": true,
+  "remarcadaPara": "2026-12-09 11:00",
   "status": "remarcada"
+ },
+ "20261207-1600-projeto-next-governanca-de-resultados-co-20261209": {
+  "assunto": "Projeto Next - Governança de Resultados - Comercial Make It",
+  "atualizadoEm": "",
+  "data": "2026-12-09",
+  "fim": "11:30",
+  "inicio": "11:00",
+  "local": "6º andar, sala 3",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
  },
  "20261207-1630-projeto-next-governanca-de-resultados-co": {
   "assunto": "Projeto Next - Governança de Resultados - Comercial Gadens",
@@ -1504,18 +1516,41 @@
   "local": "6º andar, sala 4",
   "motivo": "",
   "organizador": true,
+  "remarcadaPara": "2026-12-10 10:30",
   "status": "remarcada"
+ },
+ "20261207-1630-projeto-next-governanca-de-resultados-co-20261210": {
+  "assunto": "Projeto Next - Governança de Resultados - Comercial Gadens",
+  "atualizadoEm": "",
+  "data": "2026-12-10",
+  "fim": "11:00",
+  "inicio": "10:30",
+  "local": "6º andar, sala 4",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
  },
  "20261207-1700-reuniao-de-fup-suprimentos-projeto-next": {
   "assunto": "Reunião de FUP - Suprimentos - Projeto Next",
   "atualizadoEm": "2026-12-07T19:52:29.302Z",
   "data": "2026-12-07",
-  "fim": "17:30",
-  "inicio": "17:00",
-  "local": "7º andar, sala 1",
+  "fim": "17:00",
+  "inicio": "16:30",
+  "local": "Teams",
   "motivo": "",
   "organizador": true,
   "status": "realizada"
+ },
+ "20261207-1700-verificar-pops": {
+  "assunto": "Verificar POPs",
+  "atualizadoEm": "",
+  "data": "2026-12-07",
+  "fim": "19:00",
+  "inicio": "17:00",
+  "local": "",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
  },
  "20261208-1000-projeto-next-fup-governanca-marketing": {
   "assunto": "Projeto Next - FUP - Governança - Marketing",
@@ -1526,7 +1561,19 @@
   "local": "7º andar, sala 1",
   "motivo": "",
   "organizador": true,
+  "remarcadaPara": "2026-12-09 13:00",
   "status": "remarcada"
+ },
+ "20261208-1000-projeto-next-fup-governanca-marketing-20261209": {
+  "assunto": "Projeto Next - FUP - Governança - Marketing",
+  "atualizadoEm": "",
+  "data": "2026-12-09",
+  "fim": "13:30",
+  "inicio": "13:00",
+  "local": "7º andar, sala 1",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
  },
  "20261208-1300-desenho-de-fluxo-fl-ig-inc-001-ev-estudo": {
   "assunto": "Desenho de Fluxo FL.IG.INC.001 - (EV) Estudo de Viabilidade",
@@ -1594,6 +1641,28 @@
   "organizador": false,
   "status": "cancelada"
  },
+ "20261209-0900-reuniao-mensal-time-processos-20261223": {
+  "assunto": "Reunião Mensal - Time Processos",
+  "atualizadoEm": "",
+  "data": "2026-12-23",
+  "fim": "10:30",
+  "inicio": "09:00",
+  "local": "8º andar, sala 2",
+  "motivo": "",
+  "organizador": false,
+  "status": "prevista"
+ },
+ "20261209-1000-projeto-next-governanca-controladoria": {
+  "assunto": "Projeto Next - Governança - Controladoria",
+  "atualizadoEm": "",
+  "data": "2026-12-09",
+  "fim": "11:00",
+  "inicio": "10:30",
+  "local": "6º andar, sala 5",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
  "20261209-1130-projeto-next-fup-gmo": {
   "assunto": "Projeto Next - FUP - GMO",
   "atualizadoEm": "",
@@ -1638,6 +1707,17 @@
   "organizador": true,
   "status": "prevista"
  },
+ "20261210-0930-criacao-de-formulario-de-inclusao-de-ins": {
+  "assunto": "Criação de Formulário de Inclusão de Insumo",
+  "atualizadoEm": "",
+  "data": "2026-12-10",
+  "fim": "10:00",
+  "inicio": "09:30",
+  "local": "7º andar, sala 1",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
  "20261210-1330-projeto-next-revisao-de-fluxos-incorpora": {
   "assunto": "Projeto Next - Revisão de Fluxos - Incorporação Gadens",
   "atualizadoEm": "",
@@ -1666,6 +1746,17 @@
   "data": "2026-12-11",
   "fim": "18:00",
   "inicio": "11:00",
+  "local": "Teams",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20261214-0900-alinhamento-semanal-processos": {
+  "assunto": "Alinhamento Semanal - Processos",
+  "atualizadoEm": "",
+  "data": "2026-12-14",
+  "fim": "10:00",
+  "inicio": "09:00",
   "local": "Teams",
   "motivo": "",
   "organizador": true,
@@ -1770,6 +1861,17 @@
   "organizador": true,
   "status": "prevista"
  },
+ "20261215-1400-apresentacao-dos-materiais-de-gmo-suprim": {
+  "assunto": "Apresentação dos Materiais de GMO - Suprimentos",
+  "atualizadoEm": "",
+  "data": "2026-12-15",
+  "fim": "15:00",
+  "inicio": "14:00",
+  "local": "6º andar, sala 5",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
  "20261215-1500-projeto-next-governanca-inc-make-it": {
   "assunto": "Projeto Next - Governança - Inc. Make It",
   "atualizadoEm": "",
@@ -1788,6 +1890,17 @@
   "fim": "17:30",
   "inicio": "17:00",
   "local": "6º andar, sala 3",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20261216-1000-projeto-next-governanca-controladoria": {
+  "assunto": "Projeto Next - Governança - Controladoria",
+  "atualizadoEm": "",
+  "data": "2026-12-16",
+  "fim": "10:30",
+  "inicio": "10:00",
+  "local": "6º andar, sala 5",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -1836,6 +1949,17 @@
   "organizador": true,
   "status": "prevista"
  },
+ "20261217-1000-apresentacao-g-docs-aprovacao": {
+  "assunto": "Apresentação G-Docs - Aprovação",
+  "atualizadoEm": "",
+  "data": "2026-12-17",
+  "fim": "11:00",
+  "inicio": "10:00",
+  "local": "7º andar, sala 1",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
  "20261217-1330-projeto-next-revisao-de-fluxos-incorpora": {
   "assunto": "Projeto Next - Revisão de Fluxos - Incorporação Gadens",
   "atualizadoEm": "",
@@ -1852,6 +1976,17 @@
   "atualizadoEm": "",
   "data": "2026-12-18",
   "fim": "18:00",
+  "inicio": "09:00",
+  "local": "Teams",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20261221-0900-alinhamento-semanal-processos": {
+  "assunto": "Alinhamento Semanal - Processos",
+  "atualizadoEm": "",
+  "data": "2026-12-21",
+  "fim": "10:00",
   "inicio": "09:00",
   "local": "Teams",
   "motivo": "",
@@ -1979,6 +2114,17 @@
   "organizador": true,
   "status": "prevista"
  },
+ "20261223-1000-projeto-next-governanca-controladoria": {
+  "assunto": "Projeto Next - Governança - Controladoria",
+  "atualizadoEm": "",
+  "data": "2026-12-23",
+  "fim": "10:30",
+  "inicio": "10:00",
+  "local": "6º andar, sala 5",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
  "20261223-1130-projeto-next-fup-gmo": {
   "assunto": "Projeto Next - FUP - GMO",
   "atualizadoEm": "",
@@ -2033,6 +2179,17 @@
   "motivo": "Natal",
   "organizador": true,
   "status": "cancelada"
+ },
+ "20261228-0900-alinhamento-semanal-processos": {
+  "assunto": "Alinhamento Semanal - Processos",
+  "atualizadoEm": "",
+  "data": "2026-12-28",
+  "fim": "10:00",
+  "inicio": "09:00",
+  "local": "Teams",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
  },
  "20261228-1000-projeto-next-governanca-projetos-e-siste": {
   "assunto": "Projeto Next - Governança - Projetos e Sistemas",
@@ -2155,6 +2312,17 @@
   "organizador": true,
   "status": "prevista"
  },
+ "20261230-1000-projeto-next-governanca-controladoria": {
+  "assunto": "Projeto Next - Governança - Controladoria",
+  "atualizadoEm": "",
+  "data": "2026-12-30",
+  "fim": "10:30",
+  "inicio": "10:00",
+  "local": "6º andar, sala 5",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
  "20261230-1130-projeto-next-fup-gmo": {
   "assunto": "Projeto Next - FUP - GMO",
   "atualizadoEm": "",
@@ -2209,6 +2377,17 @@
   "motivo": "Ano Novo",
   "organizador": true,
   "status": "cancelada"
+ },
+ "20270104-0900-alinhamento-semanal-processos": {
+  "assunto": "Alinhamento Semanal - Processos",
+  "atualizadoEm": "",
+  "data": "2027-01-04",
+  "fim": "10:00",
+  "inicio": "09:00",
+  "local": "Teams",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
  },
  "20270104-1000-projeto-next-governanca-projetos-e-siste": {
   "assunto": "Projeto Next - Governança - Projetos e Sistemas",
@@ -2331,6 +2510,17 @@
   "organizador": true,
   "status": "prevista"
  },
+ "20270106-1000-projeto-next-governanca-controladoria": {
+  "assunto": "Projeto Next - Governança - Controladoria",
+  "atualizadoEm": "",
+  "data": "2027-01-06",
+  "fim": "10:30",
+  "inicio": "10:00",
+  "local": "6º andar, sala 5",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
  "20270106-1130-projeto-next-fup-gmo": {
   "assunto": "Projeto Next - FUP - GMO",
   "atualizadoEm": "",
@@ -2392,6 +2582,17 @@
   "data": "2027-01-07",
   "fim": "18:00",
   "inicio": "13:30",
+  "local": "Teams",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270111-0900-alinhamento-semanal-processos": {
+  "assunto": "Alinhamento Semanal - Processos",
+  "atualizadoEm": "",
+  "data": "2027-01-11",
+  "fim": "10:00",
+  "inicio": "09:00",
   "local": "Teams",
   "motivo": "",
   "organizador": true,
@@ -2529,6 +2730,17 @@
   "organizador": false,
   "status": "prevista"
  },
+ "20270113-1000-projeto-next-governanca-controladoria": {
+  "assunto": "Projeto Next - Governança - Controladoria",
+  "atualizadoEm": "",
+  "data": "2027-01-13",
+  "fim": "10:30",
+  "inicio": "10:00",
+  "local": "6º andar, sala 5",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
  "20270113-1130-projeto-next-fup-gmo": {
   "assunto": "Projeto Next - FUP - GMO",
   "atualizadoEm": "",
@@ -2579,6 +2791,17 @@
   "data": "2027-01-14",
   "fim": "18:00",
   "inicio": "13:30",
+  "local": "Teams",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270118-0900-alinhamento-semanal-processos": {
+  "assunto": "Alinhamento Semanal - Processos",
+  "atualizadoEm": "",
+  "data": "2027-01-18",
+  "fim": "10:00",
+  "inicio": "09:00",
   "local": "Teams",
   "motivo": "",
   "organizador": true,
@@ -2705,6 +2928,17 @@
   "organizador": true,
   "status": "prevista"
  },
+ "20270120-1000-projeto-next-governanca-controladoria": {
+  "assunto": "Projeto Next - Governança - Controladoria",
+  "atualizadoEm": "",
+  "data": "2027-01-20",
+  "fim": "10:30",
+  "inicio": "10:00",
+  "local": "6º andar, sala 5",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
  "20270120-1130-projeto-next-fup-gmo": {
   "assunto": "Projeto Next - FUP - GMO",
   "atualizadoEm": "",
@@ -2755,6 +2989,17 @@
   "data": "2027-01-21",
   "fim": "18:00",
   "inicio": "13:30",
+  "local": "Teams",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270125-0900-alinhamento-semanal-processos": {
+  "assunto": "Alinhamento Semanal - Processos",
+  "atualizadoEm": "",
+  "data": "2027-01-25",
+  "fim": "10:00",
+  "inicio": "09:00",
   "local": "Teams",
   "motivo": "",
   "organizador": true,
@@ -2881,6 +3126,17 @@
   "organizador": true,
   "status": "prevista"
  },
+ "20270127-1000-projeto-next-governanca-controladoria": {
+  "assunto": "Projeto Next - Governança - Controladoria",
+  "atualizadoEm": "",
+  "data": "2027-01-27",
+  "fim": "10:30",
+  "inicio": "10:00",
+  "local": "6º andar, sala 5",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
  "20270127-1130-projeto-next-fup-gmo": {
   "assunto": "Projeto Next - FUP - GMO",
   "atualizadoEm": "",
@@ -2931,6 +3187,17 @@
   "data": "2027-01-28",
   "fim": "18:00",
   "inicio": "13:30",
+  "local": "Teams",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270201-0900-alinhamento-semanal-processos": {
+  "assunto": "Alinhamento Semanal - Processos",
+  "atualizadoEm": "",
+  "data": "2027-02-01",
+  "fim": "10:00",
+  "inicio": "09:00",
   "local": "Teams",
   "motivo": "",
   "organizador": true,
@@ -3057,6 +3324,17 @@
   "organizador": true,
   "status": "prevista"
  },
+ "20270203-1000-projeto-next-governanca-controladoria": {
+  "assunto": "Projeto Next - Governança - Controladoria",
+  "atualizadoEm": "",
+  "data": "2027-02-03",
+  "fim": "10:30",
+  "inicio": "10:00",
+  "local": "6º andar, sala 5",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
  "20270203-1130-projeto-next-fup-gmo": {
   "assunto": "Projeto Next - FUP - GMO",
   "atualizadoEm": "",
@@ -3135,27 +3413,25 @@
   "status": "ausente"
  },
  "aus-20261201": {
-  "data": "2026-12-01",
-  "inicio": "00:00",
-  "fim": "23:59",
   "assunto": "Ausência",
-  "local": "",
-  "organizador": false,
-  "status": "ausente",
-  "motivo": "Atestado médico",
   "atualizadoEm": "2026-12-07T17:22:09.206Z",
-  "id": "aus-20261201"
+  "data": "2026-12-01",
+  "fim": "23:59",
+  "inicio": "00:00",
+  "local": "",
+  "motivo": "Atestado médico",
+  "organizador": false,
+  "status": "ausente"
  },
  "aus-20261202": {
-  "data": "2026-12-02",
-  "inicio": "00:00",
-  "fim": "23:59",
   "assunto": "Ausência",
-  "local": "",
-  "organizador": false,
-  "status": "ausente",
-  "motivo": "Atestado médico",
   "atualizadoEm": "2026-12-07T17:22:12.629Z",
-  "id": "aus-20261202"
+  "data": "2026-12-02",
+  "fim": "23:59",
+  "inicio": "00:00",
+  "local": "",
+  "motivo": "Atestado médico",
+  "organizador": false,
+  "status": "ausente"
  }
 }
