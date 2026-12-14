@@ -1777,9 +1777,9 @@
   "assunto": "Projeto Next - Governança - Projetos e Sistemas",
   "atualizadoEm": "",
   "data": "2026-12-14",
-  "fim": "18:00",
-  "inicio": "17:30",
-  "local": "6º andar, sala 4",
+  "fim": "17:00",
+  "inicio": "16:30",
+  "local": "6º andar, sala 5",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -1790,7 +1790,7 @@
   "data": "2026-12-14",
   "fim": "14:00",
   "inicio": "13:30",
-  "local": "6º andar, sala 3",
+  "local": "6º andar, sala 4",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -1824,17 +1824,6 @@
   "fim": "16:00",
   "inicio": "15:30",
   "local": "6º andar, sala 4",
-  "motivo": "",
-  "organizador": true,
-  "status": "prevista"
- },
- "20261214-1600-projeto-next-governanca-de-resultados-co": {
-  "assunto": "Projeto Next - Governança de Resultados - Comercial Make It",
-  "atualizadoEm": "",
-  "data": "2026-12-14",
-  "fim": "16:30",
-  "inicio": "16:00",
-  "local": "6º andar, sala 3",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
