@@ -1267,10 +1267,10 @@
  "20261201-1600-atualizacao-de-fluxo-nn-negociacao": {
   "assunto": "Atualização de Fluxo NN - Negociação",
   "atualizadoEm": "",
-  "data": "2026-12-01",
-  "fim": "17:30",
-  "inicio": "16:00",
-  "local": "7º andar, sala 2",
+  "data": "2026-12-15",
+  "fim": "16:30",
+  "inicio": "15:30",
+  "local": "6º andar, sala 3",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -1777,15 +1777,15 @@
   "assunto": "Projeto Next - Governança - Projetos e Sistemas",
   "atualizadoEm": "",
   "data": "2026-12-14",
-  "fim": "11:00",
-  "inicio": "10:00",
+  "fim": "18:00",
+  "inicio": "17:30",
   "local": "6º andar, sala 4",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
  },
  "20261214-1330-projeto-next-governanca-orcamento-e-proj": {
-  "assunto": "Projeto Next - Governança - Orçamento e Projetos Complementares",
+  "assunto": "Projeto Next - Governança - Orçamento/Pjt. Complementares/Padronização",
   "atualizadoEm": "",
   "data": "2026-12-14",
   "fim": "14:00",
@@ -1812,7 +1812,7 @@
   "data": "2026-12-14",
   "fim": "15:30",
   "inicio": "15:00",
-  "local": "Teams",
+  "local": "Teams e 6º andar, sala 4",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -1823,7 +1823,7 @@
   "data": "2026-12-14",
   "fim": "16:00",
   "inicio": "15:30",
-  "local": "7º andar, sala 1",
+  "local": "6º andar, sala 4",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -1842,9 +1842,9 @@
  "20261214-1630-projeto-next-governanca-de-resultados-co": {
   "assunto": "Projeto Next - Governança de Resultados - Comercial Gadens",
   "atualizadoEm": "",
-  "data": "2026-12-14",
-  "fim": "17:00",
-  "inicio": "16:30",
+  "data": "2026-12-15",
+  "fim": "11:00",
+  "inicio": "10:30",
   "local": "6º andar, sala 4",
   "motivo": "",
   "organizador": true,
@@ -1856,7 +1856,7 @@
   "data": "2026-12-14",
   "fim": "17:30",
   "inicio": "17:00",
-  "local": "7º andar, sala 1",
+  "local": "6º andar, sala 5",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -1868,6 +1868,28 @@
   "fim": "10:30",
   "inicio": "10:00",
   "local": "7º andar, sala 1",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20261215-1100-projeto-next-governanca-de-resultados-pl": {
+  "assunto": "Projeto Next - Governança de Resultados - Planejamento e Controle",
+  "atualizadoEm": "",
+  "data": "2026-12-15",
+  "fim": "11:30",
+  "inicio": "11:00",
+  "local": "6º andar, sala 4",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20261215-1330-projeto-next-governanca-de-resultados-cr": {
+  "assunto": "Projeto Next - Governança de Resultados - Crédito Imobiliário",
+  "atualizadoEm": "",
+  "data": "2026-12-15",
+  "fim": "14:00",
+  "inicio": "13:30",
+  "local": "6º andar, sala 4",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -1938,6 +1960,17 @@
   "organizador": true,
   "status": "prevista"
  },
+ "20261216-1330-projeto-next-governanca-de-resultados-qu": {
+  "assunto": "Projeto Next - Governança de Resultados - Qualidade e SST",
+  "atualizadoEm": "",
+  "data": "2026-12-16",
+  "fim": "14:00",
+  "inicio": "13:30",
+  "local": "6º andar, sala 5",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
  "20261216-1430-projeto-next-governanca-engenharia-de-ob": {
   "assunto": "Projeto Next - Governança - Engenharia de Obras",
   "atualizadoEm": "",
@@ -2004,6 +2037,17 @@
   "organizador": true,
   "status": "prevista"
  },
+ "20261218-1800-fechamento-semanal-processos": {
+  "assunto": "Fechamento Semanal - Processos",
+  "atualizadoEm": "",
+  "data": "2026-12-18",
+  "fim": "18:30",
+  "inicio": "18:00",
+  "local": "7º andar, sala 2",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
  "20261221-0900-alinhamento-semanal-processos": {
   "assunto": "Alinhamento Semanal - Processos",
   "atualizadoEm": "",
@@ -2027,7 +2071,7 @@
   "status": "prevista"
  },
  "20261221-1330-projeto-next-governanca-orcamento-e-proj": {
-  "assunto": "Projeto Next - Governança - Orçamento e Projetos Complementares",
+  "assunto": "Projeto Next - Governança - Orçamento/Pjt. Complementares/Padronização",
   "atualizadoEm": "",
   "data": "2026-12-21",
   "fim": "14:00",
@@ -2098,7 +2142,7 @@
   "data": "2026-12-21",
   "fim": "17:30",
   "inicio": "17:00",
-  "local": "7º andar, sala 1",
+  "local": "Teams",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -2110,6 +2154,28 @@
   "fim": "10:30",
   "inicio": "10:00",
   "local": "7º andar, sala 1",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20261222-1100-projeto-next-governanca-de-resultados-pl": {
+  "assunto": "Projeto Next - Governança de Resultados - Planejamento e Controle",
+  "atualizadoEm": "",
+  "data": "2026-12-22",
+  "fim": "11:30",
+  "inicio": "11:00",
+  "local": "6º andar, sala 4",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20261222-1330-projeto-next-governanca-de-resultados-cr": {
+  "assunto": "Projeto Next - Governança de Resultados - Crédito Imobiliário",
+  "atualizadoEm": "",
+  "data": "2026-12-22",
+  "fim": "14:00",
+  "inicio": "13:30",
+  "local": "6º andar, sala 4",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -2202,6 +2268,17 @@
   "organizador": true,
   "status": "cancelada"
  },
+ "20261225-1800-fechamento-semanal-processos": {
+  "assunto": "Fechamento Semanal - Processos",
+  "atualizadoEm": "",
+  "data": "2026-12-25",
+  "fim": "18:30",
+  "inicio": "18:00",
+  "local": "7º andar, sala 2",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
  "20261228-0900-alinhamento-semanal-processos": {
   "assunto": "Alinhamento Semanal - Processos",
   "atualizadoEm": "",
@@ -2225,7 +2302,7 @@
   "status": "prevista"
  },
  "20261228-1330-projeto-next-governanca-orcamento-e-proj": {
-  "assunto": "Projeto Next - Governança - Orçamento e Projetos Complementares",
+  "assunto": "Projeto Next - Governança - Orçamento/Pjt. Complementares/Padronização",
   "atualizadoEm": "",
   "data": "2026-12-28",
   "fim": "14:00",
@@ -2296,7 +2373,7 @@
   "data": "2026-12-28",
   "fim": "17:30",
   "inicio": "17:00",
-  "local": "7º andar, sala 1",
+  "local": "Teams",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -2308,6 +2385,28 @@
   "fim": "10:30",
   "inicio": "10:00",
   "local": "7º andar, sala 1",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20261229-1100-projeto-next-governanca-de-resultados-pl": {
+  "assunto": "Projeto Next - Governança de Resultados - Planejamento e Controle",
+  "atualizadoEm": "",
+  "data": "2026-12-29",
+  "fim": "11:30",
+  "inicio": "11:00",
+  "local": "6º andar, sala 4",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20261229-1330-projeto-next-governanca-de-resultados-cr": {
+  "assunto": "Projeto Next - Governança de Resultados - Crédito Imobiliário",
+  "atualizadoEm": "",
+  "data": "2026-12-29",
+  "fim": "14:00",
+  "inicio": "13:30",
+  "local": "6º andar, sala 4",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -2400,6 +2499,17 @@
   "organizador": true,
   "status": "cancelada"
  },
+ "20270101-1800-fechamento-semanal-processos": {
+  "assunto": "Fechamento Semanal - Processos",
+  "atualizadoEm": "",
+  "data": "2027-01-01",
+  "fim": "18:30",
+  "inicio": "18:00",
+  "local": "7º andar, sala 2",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
  "20270104-0900-alinhamento-semanal-processos": {
   "assunto": "Alinhamento Semanal - Processos",
   "atualizadoEm": "",
@@ -2423,7 +2533,7 @@
   "status": "prevista"
  },
  "20270104-1330-projeto-next-governanca-orcamento-e-proj": {
-  "assunto": "Projeto Next - Governança - Orçamento e Projetos Complementares",
+  "assunto": "Projeto Next - Governança - Orçamento/Pjt. Complementares/Padronização",
   "atualizadoEm": "",
   "data": "2027-01-04",
   "fim": "14:00",
@@ -2494,7 +2604,7 @@
   "data": "2027-01-04",
   "fim": "17:30",
   "inicio": "17:00",
-  "local": "7º andar, sala 1",
+  "local": "Teams",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -2506,6 +2616,28 @@
   "fim": "10:30",
   "inicio": "10:00",
   "local": "7º andar, sala 1",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270105-1100-projeto-next-governanca-de-resultados-pl": {
+  "assunto": "Projeto Next - Governança de Resultados - Planejamento e Controle",
+  "atualizadoEm": "",
+  "data": "2027-01-05",
+  "fim": "11:30",
+  "inicio": "11:00",
+  "local": "6º andar, sala 4",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270105-1330-projeto-next-governanca-de-resultados-cr": {
+  "assunto": "Projeto Next - Governança de Resultados - Crédito Imobiliário",
+  "atualizadoEm": "",
+  "data": "2027-01-05",
+  "fim": "14:00",
+  "inicio": "13:30",
+  "local": "6º andar, sala 4",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -2609,6 +2741,17 @@
   "organizador": true,
   "status": "prevista"
  },
+ "20270108-1800-fechamento-semanal-processos": {
+  "assunto": "Fechamento Semanal - Processos",
+  "atualizadoEm": "",
+  "data": "2027-01-08",
+  "fim": "18:30",
+  "inicio": "18:00",
+  "local": "7º andar, sala 2",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
  "20270111-0900-alinhamento-semanal-processos": {
   "assunto": "Alinhamento Semanal - Processos",
   "atualizadoEm": "",
@@ -2632,7 +2775,7 @@
   "status": "prevista"
  },
  "20270111-1330-projeto-next-governanca-orcamento-e-proj": {
-  "assunto": "Projeto Next - Governança - Orçamento e Projetos Complementares",
+  "assunto": "Projeto Next - Governança - Orçamento/Pjt. Complementares/Padronização",
   "atualizadoEm": "",
   "data": "2027-01-11",
   "fim": "14:00",
@@ -2703,7 +2846,7 @@
   "data": "2027-01-11",
   "fim": "17:30",
   "inicio": "17:00",
-  "local": "7º andar, sala 1",
+  "local": "Teams",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -2715,6 +2858,28 @@
   "fim": "10:30",
   "inicio": "10:00",
   "local": "7º andar, sala 1",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270112-1100-projeto-next-governanca-de-resultados-pl": {
+  "assunto": "Projeto Next - Governança de Resultados - Planejamento e Controle",
+  "atualizadoEm": "",
+  "data": "2027-01-12",
+  "fim": "11:30",
+  "inicio": "11:00",
+  "local": "6º andar, sala 4",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270112-1330-projeto-next-governanca-de-resultados-cr": {
+  "assunto": "Projeto Next - Governança de Resultados - Crédito Imobiliário",
+  "atualizadoEm": "",
+  "data": "2027-01-12",
+  "fim": "14:00",
+  "inicio": "13:30",
+  "local": "6º andar, sala 4",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -2818,6 +2983,17 @@
   "organizador": true,
   "status": "prevista"
  },
+ "20270115-1800-fechamento-semanal-processos": {
+  "assunto": "Fechamento Semanal - Processos",
+  "atualizadoEm": "",
+  "data": "2027-01-15",
+  "fim": "18:30",
+  "inicio": "18:00",
+  "local": "7º andar, sala 2",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
  "20270118-0900-alinhamento-semanal-processos": {
   "assunto": "Alinhamento Semanal - Processos",
   "atualizadoEm": "",
@@ -2841,7 +3017,7 @@
   "status": "prevista"
  },
  "20270118-1330-projeto-next-governanca-orcamento-e-proj": {
-  "assunto": "Projeto Next - Governança - Orçamento e Projetos Complementares",
+  "assunto": "Projeto Next - Governança - Orçamento/Pjt. Complementares/Padronização",
   "atualizadoEm": "",
   "data": "2027-01-18",
   "fim": "14:00",
@@ -2912,7 +3088,7 @@
   "data": "2027-01-18",
   "fim": "17:30",
   "inicio": "17:00",
-  "local": "7º andar, sala 1",
+  "local": "Teams",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -2924,6 +3100,28 @@
   "fim": "10:30",
   "inicio": "10:00",
   "local": "7º andar, sala 1",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270119-1100-projeto-next-governanca-de-resultados-pl": {
+  "assunto": "Projeto Next - Governança de Resultados - Planejamento e Controle",
+  "atualizadoEm": "",
+  "data": "2027-01-19",
+  "fim": "11:30",
+  "inicio": "11:00",
+  "local": "6º andar, sala 4",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270119-1330-projeto-next-governanca-de-resultados-cr": {
+  "assunto": "Projeto Next - Governança de Resultados - Crédito Imobiliário",
+  "atualizadoEm": "",
+  "data": "2027-01-19",
+  "fim": "14:00",
+  "inicio": "13:30",
+  "local": "6º andar, sala 4",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -3016,6 +3214,17 @@
   "organizador": true,
   "status": "prevista"
  },
+ "20270122-1800-fechamento-semanal-processos": {
+  "assunto": "Fechamento Semanal - Processos",
+  "atualizadoEm": "",
+  "data": "2027-01-22",
+  "fim": "18:30",
+  "inicio": "18:00",
+  "local": "7º andar, sala 2",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
  "20270125-0900-alinhamento-semanal-processos": {
   "assunto": "Alinhamento Semanal - Processos",
   "atualizadoEm": "",
@@ -3039,7 +3248,7 @@
   "status": "prevista"
  },
  "20270125-1330-projeto-next-governanca-orcamento-e-proj": {
-  "assunto": "Projeto Next - Governança - Orçamento e Projetos Complementares",
+  "assunto": "Projeto Next - Governança - Orçamento/Pjt. Complementares/Padronização",
   "atualizadoEm": "",
   "data": "2027-01-25",
   "fim": "14:00",
@@ -3110,7 +3319,7 @@
   "data": "2027-01-25",
   "fim": "17:30",
   "inicio": "17:00",
-  "local": "7º andar, sala 1",
+  "local": "Teams",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -3122,6 +3331,28 @@
   "fim": "10:30",
   "inicio": "10:00",
   "local": "7º andar, sala 1",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270126-1100-projeto-next-governanca-de-resultados-pl": {
+  "assunto": "Projeto Next - Governança de Resultados - Planejamento e Controle",
+  "atualizadoEm": "",
+  "data": "2027-01-26",
+  "fim": "11:30",
+  "inicio": "11:00",
+  "local": "6º andar, sala 4",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270126-1330-projeto-next-governanca-de-resultados-cr": {
+  "assunto": "Projeto Next - Governança de Resultados - Crédito Imobiliário",
+  "atualizadoEm": "",
+  "data": "2027-01-26",
+  "fim": "14:00",
+  "inicio": "13:30",
+  "local": "6º andar, sala 4",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -3214,6 +3445,17 @@
   "organizador": true,
   "status": "prevista"
  },
+ "20270129-1800-fechamento-semanal-processos": {
+  "assunto": "Fechamento Semanal - Processos",
+  "atualizadoEm": "",
+  "data": "2027-01-29",
+  "fim": "18:30",
+  "inicio": "18:00",
+  "local": "7º andar, sala 2",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
  "20270201-0900-alinhamento-semanal-processos": {
   "assunto": "Alinhamento Semanal - Processos",
   "atualizadoEm": "",
@@ -3237,7 +3479,7 @@
   "status": "prevista"
  },
  "20270201-1330-projeto-next-governanca-orcamento-e-proj": {
-  "assunto": "Projeto Next - Governança - Orçamento e Projetos Complementares",
+  "assunto": "Projeto Next - Governança - Orçamento/Pjt. Complementares/Padronização",
   "atualizadoEm": "",
   "data": "2027-02-01",
   "fim": "14:00",
@@ -3308,7 +3550,7 @@
   "data": "2027-02-01",
   "fim": "17:30",
   "inicio": "17:00",
-  "local": "7º andar, sala 1",
+  "local": "Teams",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -3320,6 +3562,28 @@
   "fim": "10:30",
   "inicio": "10:00",
   "local": "7º andar, sala 1",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270202-1100-projeto-next-governanca-de-resultados-pl": {
+  "assunto": "Projeto Next - Governança de Resultados - Planejamento e Controle",
+  "atualizadoEm": "",
+  "data": "2027-02-02",
+  "fim": "11:30",
+  "inicio": "11:00",
+  "local": "6º andar, sala 4",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270202-1330-projeto-next-governanca-de-resultados-cr": {
+  "assunto": "Projeto Next - Governança de Resultados - Crédito Imobiliário",
+  "atualizadoEm": "",
+  "data": "2027-02-02",
+  "fim": "14:00",
+  "inicio": "13:30",
+  "local": "6º andar, sala 4",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -3412,6 +3676,17 @@
   "organizador": true,
   "status": "prevista"
  },
+ "20270205-1800-fechamento-semanal-processos": {
+  "assunto": "Fechamento Semanal - Processos",
+  "atualizadoEm": "",
+  "data": "2027-02-05",
+  "fim": "18:30",
+  "inicio": "18:00",
+  "local": "7º andar, sala 2",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
  "20270208-0900-alinhamento-semanal-processos": {
   "assunto": "Alinhamento Semanal - Processos",
   "atualizadoEm": "",
@@ -3435,7 +3710,7 @@
   "status": "prevista"
  },
  "20270208-1330-projeto-next-governanca-orcamento-e-proj": {
-  "assunto": "Projeto Next - Governança - Orçamento e Projetos Complementares",
+  "assunto": "Projeto Next - Governança - Orçamento/Pjt. Complementares/Padronização",
   "atualizadoEm": "",
   "data": "2027-02-08",
   "fim": "14:00",
@@ -3506,7 +3781,29 @@
   "data": "2027-02-08",
   "fim": "17:30",
   "inicio": "17:00",
-  "local": "7º andar, sala 1",
+  "local": "Teams",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270209-1100-projeto-next-governanca-de-resultados-pl": {
+  "assunto": "Projeto Next - Governança de Resultados - Planejamento e Controle",
+  "atualizadoEm": "",
+  "data": "2027-02-09",
+  "fim": "11:30",
+  "inicio": "11:00",
+  "local": "6º andar, sala 4",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270209-1330-projeto-next-governanca-de-resultados-cr": {
+  "assunto": "Projeto Next - Governança de Resultados - Crédito Imobiliário",
+  "atualizadoEm": "",
+  "data": "2027-02-09",
+  "fim": "14:00",
+  "inicio": "13:30",
+  "local": "6º andar, sala 4",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
