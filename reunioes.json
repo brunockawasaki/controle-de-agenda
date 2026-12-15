@@ -1831,9 +1831,9 @@
  "20261214-1630-projeto-next-governanca-de-resultados-co": {
   "assunto": "Projeto Next - Governança de Resultados - Comercial Gadens",
   "atualizadoEm": "",
-  "data": "2026-12-15",
-  "fim": "11:00",
-  "inicio": "10:30",
+  "data": "2026-12-17",
+  "fim": "12:00",
+  "inicio": "11:30",
   "local": "6º andar, sala 4",
   "motivo": "",
   "organizador": true,
@@ -3892,6 +3892,17 @@
   "fim": "18:00",
   "inicio": "13:30",
   "local": "Teams",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270212-1800-fechamento-semanal-processos": {
+  "assunto": "Fechamento Semanal - Processos",
+  "atualizadoEm": "",
+  "data": "2027-02-12",
+  "fim": "18:30",
+  "inicio": "18:00",
+  "local": "7º andar, sala 2",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
