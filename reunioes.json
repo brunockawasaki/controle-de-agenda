@@ -1918,14 +1918,14 @@
  },
  "20261216-1000-projeto-next-governanca-controladoria": {
   "assunto": "Projeto Next - Governança - Controladoria",
-  "atualizadoEm": "",
+  "atualizadoEm": "2026-12-15T12:35:52.417Z",
   "data": "2026-12-16",
   "fim": "10:30",
   "inicio": "10:00",
   "local": "6º andar, sala 5",
-  "motivo": "",
+  "motivo": "Cancelada sem pendências da área",
   "organizador": true,
-  "status": "prevista"
+  "status": "cancelada_sem_pendencia"
  },
  "20261216-1100-conversa-processos-shopping-cidade": {
   "assunto": "Conversa Processos - Shopping Cidade",
