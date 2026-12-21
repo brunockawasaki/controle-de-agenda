@@ -2018,9 +2018,9 @@
  "20261221-0900-alinhamento-semanal-processos": {
   "assunto": "Alinhamento Semanal - Processos",
   "atualizadoEm": "",
-  "data": "2026-12-21",
-  "fim": "10:00",
-  "inicio": "09:00",
+  "data": "2026-12-23",
+  "fim": "17:30",
+  "inicio": "16:30",
   "local": "Teams",
   "motivo": "",
   "organizador": true,
@@ -2151,8 +2151,8 @@
   "assunto": "Projeto Next - Governança - Controladoria",
   "atualizadoEm": "",
   "data": "2026-12-23",
-  "fim": "10:30",
-  "inicio": "10:00",
+  "fim": "13:30",
+  "inicio": "13:00",
   "local": "6º andar, sala 5",
   "motivo": "",
   "organizador": true,
@@ -2212,28 +2212,6 @@
   "motivo": "Natal",
   "organizador": true,
   "status": "cancelada"
- },
- "20261225-1800-fechamento-semanal-processos": {
-  "assunto": "Fechamento Semanal - Processos",
-  "atualizadoEm": "",
-  "data": "2026-12-25",
-  "fim": "18:30",
-  "inicio": "18:00",
-  "local": "7º andar, sala 2",
-  "motivo": "",
-  "organizador": true,
-  "status": "prevista"
- },
- "20261228-0900-alinhamento-semanal-processos": {
-  "assunto": "Alinhamento Semanal - Processos",
-  "atualizadoEm": "",
-  "data": "2026-12-28",
-  "fim": "10:00",
-  "inicio": "09:00",
-  "local": "Teams",
-  "motivo": "",
-  "organizador": true,
-  "status": "prevista"
  },
  "20261228-1000-projeto-next-governanca-projetos-e-siste": {
   "assunto": "Projeto Next - Governança - Projetos e Sistemas",
@@ -2443,17 +2421,6 @@
   "motivo": "Ano Novo",
   "organizador": true,
   "status": "cancelada"
- },
- "20270101-1800-fechamento-semanal-processos": {
-  "assunto": "Fechamento Semanal - Processos",
-  "atualizadoEm": "",
-  "data": "2027-01-01",
-  "fim": "18:30",
-  "inicio": "18:00",
-  "local": "7º andar, sala 2",
-  "motivo": "",
-  "organizador": true,
-  "status": "prevista"
  },
  "20270104-0900-alinhamento-semanal-processos": {
   "assunto": "Alinhamento Semanal - Processos",
@@ -4024,6 +3991,83 @@
   "fim": "17:30",
   "inicio": "17:00",
   "local": "6º andar, sala 3",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270217-1000-projeto-next-governanca-controladoria": {
+  "assunto": "Projeto Next - Governança - Controladoria",
+  "atualizadoEm": "",
+  "data": "2027-02-17",
+  "fim": "10:30",
+  "inicio": "10:00",
+  "local": "6º andar, sala 5",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270217-1130-projeto-next-fup-gmo": {
+  "assunto": "Projeto Next - FUP - GMO",
+  "atualizadoEm": "",
+  "data": "2027-02-17",
+  "fim": "12:00",
+  "inicio": "11:30",
+  "local": "Teams",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270217-1430-projeto-next-governanca-engenharia-de-ob": {
+  "assunto": "Projeto Next - Governança - Engenharia de Obras",
+  "atualizadoEm": "",
+  "data": "2027-02-17",
+  "fim": "15:00",
+  "inicio": "14:30",
+  "local": "6º andar, sala 5",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270217-1500-projeto-next-governanca-novos-negocios": {
+  "assunto": "Projeto Next - Governança - Novos Negócios",
+  "atualizadoEm": "",
+  "data": "2027-02-17",
+  "fim": "15:30",
+  "inicio": "15:00",
+  "local": "7º andar, sala 2",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270217-1600-projeto-next-governanca-secretaria-de-v": {
+  "assunto": "Projeto Next - Governança - Secretaria de Vendas",
+  "atualizadoEm": "",
+  "data": "2027-02-17",
+  "fim": "16:30",
+  "inicio": "16:00",
+  "local": "7º andar, sala 1",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270218-1330-projeto-next-revisao-de-fluxos-incorpora": {
+  "assunto": "Projeto Next - Revisão de Fluxos - Incorporação Gadens",
+  "atualizadoEm": "",
+  "data": "2027-02-18",
+  "fim": "18:00",
+  "inicio": "13:30",
+  "local": "Teams",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270219-1800-fechamento-semanal-processos": {
+  "assunto": "Fechamento Semanal - Processos",
+  "atualizadoEm": "",
+  "data": "2027-02-19",
+  "fim": "18:30",
+  "inicio": "18:00",
+  "local": "7º andar, sala 2",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
