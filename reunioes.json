@@ -2046,7 +2046,19 @@
   "local": "Teams e 6º andar, sala 4",
   "motivo": "",
   "organizador": true,
+  "remarcadaPara": "2026-12-23 15:00",
   "status": "remarcada"
+ },
+ "20261221-1415-projeto-next-governanca-de-resultados-ad-20261223": {
+  "assunto": "Projeto Next - Governança - Administrativo",
+  "atualizadoEm": "",
+  "data": "2026-12-23",
+  "fim": "15:30",
+  "inicio": "15:00",
+  "local": "6º andar, sala 5",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
  },
  "20261221-1500-projeto-next-governanca-financeiro": {
   "assunto": "Projeto Next - Governança - Financeiro",
@@ -2054,7 +2066,7 @@
   "data": "2026-12-21",
   "fim": "15:30",
   "inicio": "15:00",
-  "local": "Teams",
+  "local": "Teams e 7º andar, sala 1",
   "motivo": "",
   "organizador": true,
   "status": "realizada"
@@ -2062,10 +2074,10 @@
  "20261221-1530-projeto-next-fup-governanca-juridico": {
   "assunto": "Projeto Next - FUP - Governança - Jurídico",
   "atualizadoEm": "",
-  "data": "2026-12-21",
-  "fim": "16:00",
-  "inicio": "15:30",
-  "local": "7º andar, sala 1",
+  "data": "2026-12-22",
+  "fim": "12:00",
+  "inicio": "11:30",
+  "local": "6º andar, sala 4",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -2080,17 +2092,6 @@
   "motivo": "Ausência da área responsável",
   "organizador": true,
   "status": "cancelada"
- },
- "20261221-1630-projeto-next-governanca-de-resultados-co": {
-  "assunto": "Projeto Next - Governança de Resultados - Comercial Gadens",
-  "atualizadoEm": "",
-  "data": "2026-12-21",
-  "fim": "17:00",
-  "inicio": "16:30",
-  "local": "6º andar, sala 4",
-  "motivo": "",
-  "organizador": true,
-  "status": "prevista"
  },
  "20261221-1700-reuniao-de-fup-suprimentos-projeto-next": {
   "assunto": "Reunião de FUP - Suprimentos - Projeto Next",
@@ -2505,6 +2506,17 @@
   "data": "2027-01-07",
   "fim": "18:00",
   "inicio": "13:30",
+  "local": "Teams",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270108-0900-projeto-next-fase-2-desenho-de-fluxogram": {
+  "assunto": "PROJETO NEXT - FASE 2 - DESENHO DE FLUXOGRAMAS",
+  "atualizadoEm": "",
+  "data": "2027-01-08",
+  "fim": "18:00",
+  "inicio": "09:00",
   "local": "Teams",
   "motivo": "",
   "organizador": true,
