@@ -3986,27 +3986,25 @@
   "status": "ausente"
  },
  "aus-20261224": {
-  "data": "2026-12-24",
-  "inicio": "00:00",
-  "fim": "23:59",
   "assunto": "Ausência",
-  "local": "",
-  "organizador": false,
-  "status": "ausente",
-  "motivo": "Folga",
   "atualizadoEm": "2026-12-23T12:05:06.417Z",
-  "id": "aus-20261224"
+  "data": "2026-12-24",
+  "fim": "23:59",
+  "inicio": "00:00",
+  "local": "",
+  "motivo": "Folga",
+  "organizador": false,
+  "status": "ausente"
  },
  "aus-20261231": {
-  "data": "2026-12-31",
-  "inicio": "00:00",
-  "fim": "23:59",
   "assunto": "Ausência",
-  "local": "",
-  "organizador": false,
-  "status": "ausente",
-  "motivo": "Folga",
   "atualizadoEm": "2026-12-23T12:05:11.965Z",
-  "id": "aus-20261231"
+  "data": "2026-12-31",
+  "fim": "23:59",
+  "inicio": "00:00",
+  "local": "",
+  "motivo": "Folga",
+  "organizador": false,
+  "status": "ausente"
  }
 }
