@@ -2016,12 +2016,12 @@
   "status": "realizada"
  },
  "20261221-0900-alinhamento-semanal-processos": {
-  "assunto": "Alinhamento Semanal - Processos",
+  "assunto": "Alinhamento Semanal - Processos e Auditoria",
   "atualizadoEm": "",
   "data": "2026-12-23",
   "fim": "17:30",
   "inicio": "16:30",
-  "local": "Teams",
+  "local": "Teams e 6º andar, sala 5",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -2130,8 +2130,8 @@
   "assunto": "Projeto Next - Governança - Controladoria",
   "atualizadoEm": "",
   "data": "2026-12-23",
-  "fim": "13:30",
-  "inicio": "13:00",
+  "fim": "13:45",
+  "inicio": "13:15",
   "local": "6º andar, sala 5",
   "motivo": "",
   "organizador": true,
@@ -2281,12 +2281,12 @@
   "status": "cancelada"
  },
  "20270104-0900-alinhamento-semanal-processos": {
-  "assunto": "Alinhamento Semanal - Processos",
+  "assunto": "Alinhamento Semanal - Processos e Auditoria",
   "atualizadoEm": "",
   "data": "2027-01-04",
   "fim": "10:00",
   "inicio": "09:00",
-  "local": "Teams",
+  "local": "Teams e 6º andar, sala 5",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -2511,6 +2511,17 @@
   "organizador": true,
   "status": "prevista"
  },
+ "20270108-0800-next": {
+  "assunto": "NEXT",
+  "atualizadoEm": "",
+  "data": "2027-01-08",
+  "fim": "18:00",
+  "inicio": "08:00",
+  "local": "1 Pavimento TREINAMENTO",
+  "motivo": "",
+  "organizador": false,
+  "status": "prevista"
+ },
  "20270108-0900-projeto-next-fase-2-desenho-de-fluxogram": {
   "assunto": "PROJETO NEXT - FASE 2 - DESENHO DE FLUXOGRAMAS",
   "atualizadoEm": "",
@@ -2523,7 +2534,7 @@
   "status": "prevista"
  },
  "20270108-1800-fechamento-semanal-processos": {
-  "assunto": "Fechamento Semanal - Processos",
+  "assunto": "Fechamento Semanal - Processos e Auditoria",
   "atualizadoEm": "",
   "data": "2027-01-08",
   "fim": "18:30",
@@ -2534,12 +2545,12 @@
   "status": "prevista"
  },
  "20270111-0900-alinhamento-semanal-processos": {
-  "assunto": "Alinhamento Semanal - Processos",
+  "assunto": "Alinhamento Semanal - Processos e Auditoria",
   "atualizadoEm": "",
   "data": "2027-01-11",
   "fim": "10:00",
   "inicio": "09:00",
-  "local": "Teams",
+  "local": "Teams e 6º andar, sala 5",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -2798,12 +2809,12 @@
   "status": "prevista"
  },
  "20270118-0900-alinhamento-semanal-processos": {
-  "assunto": "Alinhamento Semanal - Processos",
+  "assunto": "Alinhamento Semanal - Processos e Auditoria",
   "atualizadoEm": "",
   "data": "2027-01-18",
   "fim": "10:00",
   "inicio": "09:00",
-  "local": "Teams",
+  "local": "Teams e 6º andar, sala 5",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -3029,12 +3040,12 @@
   "status": "prevista"
  },
  "20270125-0900-alinhamento-semanal-processos": {
-  "assunto": "Alinhamento Semanal - Processos",
+  "assunto": "Alinhamento Semanal - Processos e Auditoria",
   "atualizadoEm": "",
   "data": "2027-01-25",
   "fim": "10:00",
   "inicio": "09:00",
-  "local": "Teams",
+  "local": "Teams e 6º andar, sala 5",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -3260,12 +3271,12 @@
   "status": "prevista"
  },
  "20270201-0900-alinhamento-semanal-processos": {
-  "assunto": "Alinhamento Semanal - Processos",
+  "assunto": "Alinhamento Semanal - Processos e Auditoria",
   "atualizadoEm": "",
   "data": "2027-02-01",
   "fim": "10:00",
   "inicio": "09:00",
-  "local": "Teams",
+  "local": "Teams e 6º andar, sala 5",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -3491,12 +3502,12 @@
   "status": "prevista"
  },
  "20270208-0900-alinhamento-semanal-processos": {
-  "assunto": "Alinhamento Semanal - Processos",
+  "assunto": "Alinhamento Semanal - Processos e Auditoria",
   "atualizadoEm": "",
   "data": "2027-02-08",
   "fim": "10:00",
   "inicio": "09:00",
-  "local": "Teams",
+  "local": "Teams e 6º andar, sala 5",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -3722,12 +3733,12 @@
   "status": "prevista"
  },
  "20270215-0900-alinhamento-semanal-processos": {
-  "assunto": "Alinhamento Semanal - Processos",
+  "assunto": "Alinhamento Semanal - Processos e Auditoria",
   "atualizadoEm": "",
   "data": "2027-02-15",
   "fim": "10:00",
   "inicio": "09:00",
-  "local": "Teams",
+  "local": "Teams e 6º andar, sala 5",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
