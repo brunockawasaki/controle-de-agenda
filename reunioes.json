@@ -2182,12 +2182,12 @@
   "status": "cancelada"
  },
  "20261228-1415-projeto-next-governanca-de-resultados-ad": {
-  "assunto": "Projeto Next - Governança de Resultados - Administrativo",
+  "assunto": "Projeto Next - Governança - Administrativo",
   "atualizadoEm": "",
   "data": "2026-12-28",
   "fim": "14:45",
   "inicio": "14:15",
-  "local": "Teams",
+  "local": "Teams e 7º andar, sala 1",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -2215,7 +2215,7 @@
   "status": "prevista"
  },
  "20261228-1600-projeto-next-governanca-de-resultados-co": {
-  "assunto": "Projeto Next - Governança de Resultados - Comercial Make It",
+  "assunto": "Projeto Next - Governança - Comercial Make It",
   "atualizadoEm": "",
   "data": "2026-12-28",
   "fim": "16:30",
@@ -2226,7 +2226,7 @@
   "status": "prevista"
  },
  "20261228-1630-projeto-next-governanca-de-resultados-co": {
-  "assunto": "Projeto Next - Governança de Resultados - Comercial Gadens",
+  "assunto": "Projeto Next - Governança - Comercial Gadens",
   "atualizadoEm": "",
   "data": "2026-12-28",
   "fim": "17:00",
@@ -2242,6 +2242,17 @@
   "data": "2026-12-29",
   "fim": "10:30",
   "inicio": "10:00",
+  "local": "7º andar, sala 1",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20261229-1330-revisao-de-fluxos-financeiro": {
+  "assunto": "Revisão de Fluxos - Financeiro",
+  "atualizadoEm": "",
+  "data": "2026-12-29",
+  "fim": "15:30",
+  "inicio": "13:30",
   "local": "7º andar, sala 1",
   "motivo": "",
   "organizador": true,
@@ -2303,12 +2314,12 @@
   "status": "prevista"
  },
  "20270104-1415-projeto-next-governanca-de-resultados-ad": {
-  "assunto": "Projeto Next - Governança de Resultados - Administrativo",
+  "assunto": "Projeto Next - Governança - Administrativo",
   "atualizadoEm": "",
   "data": "2027-01-04",
   "fim": "14:45",
   "inicio": "14:15",
-  "local": "Teams",
+  "local": "Teams e 7º andar, sala 1",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -2336,7 +2347,7 @@
   "status": "prevista"
  },
  "20270104-1600-projeto-next-governanca-de-resultados-co": {
-  "assunto": "Projeto Next - Governança de Resultados - Comercial Make It",
+  "assunto": "Projeto Next - Governança - Comercial Make It",
   "atualizadoEm": "",
   "data": "2027-01-04",
   "fim": "16:30",
@@ -2347,7 +2358,7 @@
   "status": "prevista"
  },
  "20270104-1630-projeto-next-governanca-de-resultados-co": {
-  "assunto": "Projeto Next - Governança de Resultados - Comercial Gadens",
+  "assunto": "Projeto Next - Governança - Comercial Gadens",
   "atualizadoEm": "",
   "data": "2027-01-04",
   "fim": "17:00",
@@ -2567,12 +2578,12 @@
   "status": "prevista"
  },
  "20270111-1415-projeto-next-governanca-de-resultados-ad": {
-  "assunto": "Projeto Next - Governança de Resultados - Administrativo",
+  "assunto": "Projeto Next - Governança - Administrativo",
   "atualizadoEm": "",
   "data": "2027-01-11",
   "fim": "14:45",
   "inicio": "14:15",
-  "local": "Teams",
+  "local": "Teams e 7º andar, sala 1",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -2600,7 +2611,7 @@
   "status": "prevista"
  },
  "20270111-1600-projeto-next-governanca-de-resultados-co": {
-  "assunto": "Projeto Next - Governança de Resultados - Comercial Make It",
+  "assunto": "Projeto Next - Governança - Comercial Make It",
   "atualizadoEm": "",
   "data": "2027-01-11",
   "fim": "16:30",
@@ -2611,7 +2622,7 @@
   "status": "prevista"
  },
  "20270111-1630-projeto-next-governanca-de-resultados-co": {
-  "assunto": "Projeto Next - Governança de Resultados - Comercial Gadens",
+  "assunto": "Projeto Next - Governança - Comercial Gadens",
   "atualizadoEm": "",
   "data": "2027-01-11",
   "fim": "17:00",
@@ -2831,12 +2842,12 @@
   "status": "prevista"
  },
  "20270118-1415-projeto-next-governanca-de-resultados-ad": {
-  "assunto": "Projeto Next - Governança de Resultados - Administrativo",
+  "assunto": "Projeto Next - Governança - Administrativo",
   "atualizadoEm": "",
   "data": "2027-01-18",
   "fim": "14:45",
   "inicio": "14:15",
-  "local": "Teams",
+  "local": "Teams e 7º andar, sala 1",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -2864,7 +2875,7 @@
   "status": "prevista"
  },
  "20270118-1600-projeto-next-governanca-de-resultados-co": {
-  "assunto": "Projeto Next - Governança de Resultados - Comercial Make It",
+  "assunto": "Projeto Next - Governança - Comercial Make It",
   "atualizadoEm": "",
   "data": "2027-01-18",
   "fim": "16:30",
@@ -2875,7 +2886,7 @@
   "status": "prevista"
  },
  "20270118-1630-projeto-next-governanca-de-resultados-co": {
-  "assunto": "Projeto Next - Governança de Resultados - Comercial Gadens",
+  "assunto": "Projeto Next - Governança - Comercial Gadens",
   "atualizadoEm": "",
   "data": "2027-01-18",
   "fim": "17:00",
@@ -3062,12 +3073,12 @@
   "status": "prevista"
  },
  "20270125-1415-projeto-next-governanca-de-resultados-ad": {
-  "assunto": "Projeto Next - Governança de Resultados - Administrativo",
+  "assunto": "Projeto Next - Governança - Administrativo",
   "atualizadoEm": "",
   "data": "2027-01-25",
   "fim": "14:45",
   "inicio": "14:15",
-  "local": "Teams",
+  "local": "Teams e 7º andar, sala 1",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -3095,7 +3106,7 @@
   "status": "prevista"
  },
  "20270125-1600-projeto-next-governanca-de-resultados-co": {
-  "assunto": "Projeto Next - Governança de Resultados - Comercial Make It",
+  "assunto": "Projeto Next - Governança - Comercial Make It",
   "atualizadoEm": "",
   "data": "2027-01-25",
   "fim": "16:30",
@@ -3106,7 +3117,7 @@
   "status": "prevista"
  },
  "20270125-1630-projeto-next-governanca-de-resultados-co": {
-  "assunto": "Projeto Next - Governança de Resultados - Comercial Gadens",
+  "assunto": "Projeto Next - Governança - Comercial Gadens",
   "atualizadoEm": "",
   "data": "2027-01-25",
   "fim": "17:00",
@@ -3293,12 +3304,12 @@
   "status": "prevista"
  },
  "20270201-1415-projeto-next-governanca-de-resultados-ad": {
-  "assunto": "Projeto Next - Governança de Resultados - Administrativo",
+  "assunto": "Projeto Next - Governança - Administrativo",
   "atualizadoEm": "",
   "data": "2027-02-01",
   "fim": "14:45",
   "inicio": "14:15",
-  "local": "Teams",
+  "local": "Teams e 7º andar, sala 1",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -3326,7 +3337,7 @@
   "status": "prevista"
  },
  "20270201-1600-projeto-next-governanca-de-resultados-co": {
-  "assunto": "Projeto Next - Governança de Resultados - Comercial Make It",
+  "assunto": "Projeto Next - Governança - Comercial Make It",
   "atualizadoEm": "",
   "data": "2027-02-01",
   "fim": "16:30",
@@ -3337,7 +3348,7 @@
   "status": "prevista"
  },
  "20270201-1630-projeto-next-governanca-de-resultados-co": {
-  "assunto": "Projeto Next - Governança de Resultados - Comercial Gadens",
+  "assunto": "Projeto Next - Governança - Comercial Gadens",
   "atualizadoEm": "",
   "data": "2027-02-01",
   "fim": "17:00",
@@ -3524,12 +3535,12 @@
   "status": "prevista"
  },
  "20270208-1415-projeto-next-governanca-de-resultados-ad": {
-  "assunto": "Projeto Next - Governança de Resultados - Administrativo",
+  "assunto": "Projeto Next - Governança - Administrativo",
   "atualizadoEm": "",
   "data": "2027-02-08",
   "fim": "14:45",
   "inicio": "14:15",
-  "local": "Teams",
+  "local": "Teams e 7º andar, sala 1",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -3557,7 +3568,7 @@
   "status": "prevista"
  },
  "20270208-1600-projeto-next-governanca-de-resultados-co": {
-  "assunto": "Projeto Next - Governança de Resultados - Comercial Make It",
+  "assunto": "Projeto Next - Governança - Comercial Make It",
   "atualizadoEm": "",
   "data": "2027-02-08",
   "fim": "16:30",
@@ -3568,7 +3579,7 @@
   "status": "prevista"
  },
  "20270208-1630-projeto-next-governanca-de-resultados-co": {
-  "assunto": "Projeto Next - Governança de Resultados - Comercial Gadens",
+  "assunto": "Projeto Next - Governança - Comercial Gadens",
   "atualizadoEm": "",
   "data": "2027-02-08",
   "fim": "17:00",
@@ -3755,12 +3766,12 @@
   "status": "prevista"
  },
  "20270215-1415-projeto-next-governanca-de-resultados-ad": {
-  "assunto": "Projeto Next - Governança de Resultados - Administrativo",
+  "assunto": "Projeto Next - Governança - Administrativo",
   "atualizadoEm": "",
   "data": "2027-02-15",
   "fim": "14:45",
   "inicio": "14:15",
-  "local": "Teams",
+  "local": "Teams e 7º andar, sala 1",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -3788,7 +3799,7 @@
   "status": "prevista"
  },
  "20270215-1600-projeto-next-governanca-de-resultados-co": {
-  "assunto": "Projeto Next - Governança de Resultados - Comercial Make It",
+  "assunto": "Projeto Next - Governança - Comercial Make It",
   "atualizadoEm": "",
   "data": "2027-02-15",
   "fim": "16:30",
@@ -3799,7 +3810,7 @@
   "status": "prevista"
  },
  "20270215-1630-projeto-next-governanca-de-resultados-co": {
-  "assunto": "Projeto Next - Governança de Resultados - Comercial Gadens",
+  "assunto": "Projeto Next - Governança - Comercial Gadens",
   "atualizadoEm": "",
   "data": "2027-02-15",
   "fim": "17:00",
@@ -3975,12 +3986,12 @@
   "status": "prevista"
  },
  "20270222-1415-projeto-next-governanca-de-resultados-ad": {
-  "assunto": "Projeto Next - Governança de Resultados - Administrativo",
+  "assunto": "Projeto Next - Governança - Administrativo",
   "atualizadoEm": "",
   "data": "2027-02-22",
   "fim": "14:45",
   "inicio": "14:15",
-  "local": "Teams",
+  "local": "Teams e 7º andar, sala 1",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
@@ -4008,7 +4019,7 @@
   "status": "prevista"
  },
  "20270222-1600-projeto-next-governanca-de-resultados-co": {
-  "assunto": "Projeto Next - Governança de Resultados - Comercial Make It",
+  "assunto": "Projeto Next - Governança - Comercial Make It",
   "atualizadoEm": "",
   "data": "2027-02-22",
   "fim": "16:30",
@@ -4019,7 +4030,7 @@
   "status": "prevista"
  },
  "20270222-1630-projeto-next-governanca-de-resultados-co": {
-  "assunto": "Projeto Next - Governança de Resultados - Comercial Gadens",
+  "assunto": "Projeto Next - Governança - Comercial Gadens",
   "atualizadoEm": "",
   "data": "2027-02-22",
   "fim": "17:00",
