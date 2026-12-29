@@ -2236,15 +2236,15 @@
   "organizador": true,
   "status": "prevista"
  },
- "20261229-1000-projeto-next-fup-governanca-marketing": {
-  "assunto": "Projeto Next - FUP - Governança - Marketing",
+ "20261229-0900-alinhamento-gestao-da-auditoria-interna": {
+  "assunto": "Alinhamento - Gestão da Auditoria Interna",
   "atualizadoEm": "",
   "data": "2026-12-29",
   "fim": "10:30",
-  "inicio": "10:00",
+  "inicio": "09:00",
   "local": "7º andar, sala 1",
   "motivo": "",
-  "organizador": true,
+  "organizador": false,
   "status": "prevista"
  },
  "20261229-1330-revisao-de-fluxos-financeiro": {
@@ -2562,6 +2562,17 @@
   "fim": "11:00",
   "inicio": "10:00",
   "local": "6º andar, sala 4",
+  "motivo": "",
+  "organizador": true,
+  "status": "prevista"
+ },
+ "20270111-1000-revisao-de-fluxos-suprimentos": {
+  "assunto": "Revisão de Fluxos - Suprimentos",
+  "atualizadoEm": "",
+  "data": "2027-01-11",
+  "fim": "12:00",
+  "inicio": "10:00",
+  "local": "9º andar, sala 1",
   "motivo": "",
   "organizador": true,
   "status": "prevista"
